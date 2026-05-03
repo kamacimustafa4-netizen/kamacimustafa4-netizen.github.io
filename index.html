@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Açık Öğretim Akademi</title>
+  <meta name="description" content="Açık Öğretim Akademi resmi geliştirici sayfası.">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #eef4ff;
+      --card: rgba(255, 255, 255, 0.86);
+      --line: rgba(133, 163, 208, 0.28);
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #2563eb;
+      --accent-soft: #dbeafe;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top, #dbeafe 0%, rgba(219, 234, 254, 0) 42%),
+        linear-gradient(180deg, #f8fbff 0%, var(--bg) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .card {
+      width: min(760px, 100%);
+      background: var(--card);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      box-shadow: 0 24px 60px rgba(37, 99, 235, 0.12);
+      padding: 36px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    h1 {
+      margin: 18px 0 10px;
+      font-size: clamp(32px, 5vw, 52px);
+      line-height: 1.02;
+      letter-spacing: -0.03em;
+    }
+
+    p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.7;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 28px;
+    }
+
+    .panel {
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: rgba(255, 255, 255, 0.72);
+      padding: 18px 18px 20px;
+    }
+
+    .panel h2 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      color: var(--accent);
+    }
+
+    .panel p,
+    .panel a {
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .panel a:hover {
+      color: var(--accent);
+    }
+
+    .footer {
+      margin-top: 26px;
+      font-size: 14px;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="badge">Açık Öğretim Akademi</div>
+    <h1>Ders notları, çıkmış sorular ve düzenli çalışma desteği</h1>
+    <p>
+      Açık Öğretim Akademi, öğrencilerin ders içeriklerine daha kolay erişmesini ve
+      sınav hazırlık sürecini daha planlı şekilde yönetmesini desteklemek için geliştirilmiştir.
+    </p>
+
+    <section class="grid">
+      <article class="panel">
+        <h2>Geliştirici Web Sitesi</h2>
+        <p>Bu sayfa Google Play ve AdMob doğrulamaları için resmi geliştirici sayfası olarak kullanılmaktadır.</p>
+      </article>
+      <article class="panel">
+        <h2>İletişim</h2>
+        <a href="mailto:acikogretimakademi@gmail.com">acikogretimakademi@gmail.com</a>
+      </article>
+      <article class="panel">
+        <h2>app-ads.txt</h2>
+        <a href="/app-ads.txt">/app-ads.txt</a>
+      </article>
+    </section>
+
+    <div class="footer">
+      Son güncelleme: Mayıs 2026
+    </div>
+  </main>
+</body>
+</html>
